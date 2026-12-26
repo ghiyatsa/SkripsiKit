@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import yaml
+from pypandoc import get_pandoc_path
 
 LOCAL = Path("lokal")
 OUT = LOCAL / "hasil"
@@ -161,7 +162,7 @@ def convert(cfg, source, target):
     )
     csl = Path("styles/apa.csl").resolve() if cfg["sitasi"] == "apa" else local_file(cfg["sitasi"])
     args = [
-        "pandoc",
+        get_pandoc_path(),
         "--sandbox",
         "--from=markdown-yaml_metadata_block-raw_html-raw_tex-raw_attribute",
         "--to=docx",
@@ -180,7 +181,7 @@ def convert(cfg, source, target):
 def run(args):
     if args.cmd == "doctor":
         for name, exe in [
-            ("Pandoc", shutil.which("pandoc")),
+            ("Pandoc", get_pandoc_path()),
             ("LibreOffice", office()),
             ("Mermaid (opsional)", shutil.which("mmdc")),
         ]:

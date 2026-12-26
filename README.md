@@ -12,7 +12,7 @@ Agen akan menanyakan tahap, topik, pedoman, metode, sitasi, dan prioritas. Jika 
 
 ## Mulai tanpa AI
 
-Pasang [Python 3.10+](https://www.python.org/downloads/), [Pandoc 3+](https://pandoc.org/installing.html) dan [LibreOffice Writer](https://www.libreoffice.org/download/download-libreoffice/) untuk PDF. Pada macOS atau Linux, gunakan python3 jika diperlukan. Buka terminal di folder proyek.
+Pasang [Python 3.10+](https://www.python.org/downloads/) dan [LibreOffice Writer](https://www.libreoffice.org/download/download-libreoffice/) untuk PDF. Pandoc disertakan melalui pypandoc_binary saat setup. Pada macOS atau Linux, gunakan python3 jika diperlukan. Buka terminal di folder proyek.
 
 ```sh
 python kit.py setup

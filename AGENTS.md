@@ -17,7 +17,7 @@ Tanyakan satu hal per giliran. Tunggu jawaban sebelum melanjutkan. Pengguna bole
 
 ## Menyiapkan proyek
 
-- Cek Python 3.10+, Pandoc, dan LibreOffice. Terangkan dependensi yang perlu diunduh. Gunakan `python kit.py setup` dan `python kit.py doctor`. Gunakan python3 jika diperlukan.
+- Cek Python 3.10+ dan LibreOffice. Terangkan bahwa setup mengunduh Pandoc dan paket Python. Gunakan `python kit.py setup` dan `python kit.py doctor`. Gunakan python3 jika diperlukan.
 - Jalankan `python kit.py init --defaults` hanya untuk proyek baru. Jika lokal/ sudah ada, hentikan inisialisasi dan periksa bersama pengguna. Jangan hapus folder itu.
 - Tulis pilihan yang sudah dikonfirmasi ke lokal/config.yaml. Hormati tipe string untuk NIM dan tahun. Jangan minta NIM, kontak, tanda tangan, atau identitas pribadi. Arahkan pengguna mengisi kolom identitas sendiri di editor. Jangan mengambil identitas dari akun, profil Git, atau nama folder.
 - Tulis tujuan, keputusan, dan langkah berikutnya di lokal/CATATAN.md. Ubah berkas lokal/bab*.md sesuai kebutuhan. Simpan pertanyaan yang belum terjawab. Jangan menyunting templates/ untuk personalisasi.

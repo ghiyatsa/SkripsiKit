@@ -75,12 +75,11 @@ class ProjectTest(unittest.TestCase):
         self.assertEqual(compare(new, new, packet), [])
         self.assertFalse(packet.exists())
 
-    @unittest.skipUnless(shutil.which("pandoc"), "Pandoc tidak tersedia")
     def test_missing_citation_fails(self):
         with self.assertRaises(subprocess.CalledProcessError):
             convert(self.cfg, "Sumber [@tidakada].", OUT / "uji.docx")
 
-    @unittest.skipUnless(shutil.which("pandoc") and office(), "Perlu Pandoc dan LibreOffice")
+    @unittest.skipUnless(office(), "Perlu LibreOffice")
     def test_full_document(self):
         self.cfg.update(
             profil="unimal-teknik",
