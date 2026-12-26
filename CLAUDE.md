@@ -1,0 +1,1 @@
+Baca AGENTS.md di akar repo sebelum bekerja. Untuk pengguna baru yang ingin memulai, jalankan wawancara setup satu pertanyaan per giliran sesuai panduan tersebut. Jangan meminta identitas pribadi lewat chat. Simpan penyesuaian mahasiswa di lokal/ dan pertahankan semua draf yang sudah ada.

@@ -1,0 +1,19 @@
+# Salinan pribadi berada di lokal/config.yaml.
+profil: umum
+tahap: proposal
+metode: belum ditentukan
+judul: Judul Penelitian
+nama: Nama Mahasiswa
+nim: "Nomor Induk"
+universitas: Nama Universitas
+fakultas: Nama Fakultas
+prodi: Program Studi
+pembimbing: []
+kota: Kota
+tahun: "Tahun"
+tanggal_pengantar: ""
+logo: ""
+sitasi: apa
+# Kunci di bawah mengganti pengaturan profil. Satuan margin dalam cm.
+format: {}
+istilah: {}
