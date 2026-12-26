@@ -1,6 +1,7 @@
 # Hanya sumber template yang boleh masuk Git secara default.
 /*
 !/.gitignore
+!/.gitattributes
 !/.github/
 !/.githooks/
 !/AGENTS.md

@@ -13,6 +13,7 @@ ROOTS = {
     "LICENSE",
     "Makefile",
     ".gitignore",
+    ".gitattributes",
     "kit.py",
     "requirements.txt",
 }
